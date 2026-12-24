@@ -14,9 +14,9 @@
     "inject": "node --experimental-sea-config sea-config.json && npx postject chatdacs.exe NODE_SEA_BLOB chatdacs.blob --sentinel-fuse NODE_SEA_FUSE_fce680ab2cc467b6e072b8b5df1996b2 --overwrite"
   },
   "dependencies": {
-    "axios": "0.34.0",
+    "axios": "0.36.0",
     "bilibili-live-ws": "6.3.1",
-    "canvas": "3.2.3",
+    "canvas": "3.2.5",
     "colors": "1.4.0",
     "compression": "1.8.2",
     "cookie": "1.1.1",
@@ -37,7 +37,7 @@
     "select-random-file": "1.2.4",
     "semver-diff": "3.1.1",
     "sequelize": "6.37.8",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "socket.io": "4.8.4",
     "sqlite3": "5.1.7",
     "trayicon": "1.2.2",
@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-n": "14.0.0",
     "sequelize-cli": "^6.5.2"
   },
